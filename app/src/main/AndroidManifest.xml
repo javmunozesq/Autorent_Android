@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.autorent_android">
+
+    <!-- Permiso de Internet -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.Autorent_Android">
+
+        <!-- Actividad principal (launcher) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Autorent_Android">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Otras Activities usadas por la app -->
+        <activity
+            android:name=".ui.vehiculos.VehiculosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.reservas.ReservasActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.clientes.ClientesActivity"
+            android:exported="false" />
+
+        <activity android:name=".ui.vehiculos.EditVehiculoActivity"
+            android:parentActivityName=".ui.vehiculos.VehiculosActivity" />
+
+        <activity android:name=".ui.clientes.EditClienteActivity"
+            android:parentActivityName=".ui.clientes.ClientesActivity" />
+
+        <activity android:name=".ui.reservas.EditReservaActivity"
+            android:parentActivityName=".ui.reservas.ReservasActivity" />
+
+
+    </application>
+
+</manifest>

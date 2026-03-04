@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="34dp"
+    android:height="34dp"
+    android:viewportWidth="34"
+    android:viewportHeight="34">
+    <!-- Fondo redondeado con degradado simple -->
+    <path
+        android:fillColor="#0ea5e9"
+        android:pathData="M0,6 A6,6 0 0 1 6,0 L28,0 A6,6 0 0 1 34,6 L34,28 A6,6 0 0 1 28,34 L6,34 A6,6 0 0 1 0,28 Z"/>
+    <!-- Símbolo de coche estilizado (simple) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,20 L26,20 L28,16 L6,16 Z M10,22 A2,2 0 1 1 10,18 A2,2 0 0 1 10,22 Z M24,22 A2,2 0 1 1 24,18 A2,2 0 0 1 24,22 Z"/>
+</vector>
